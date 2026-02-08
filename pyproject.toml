@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "iflow-mcp_thewebscrapingclub-ai-cursor-scraping-assistant"
+version = "0.1.0"
+description = "AI-powered Cursor assistant for web scraping using MCP protocol"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "camoufox>=0.4.11",
+    "scrapy>=2.11.0",
+]
+
+[project.scripts]
+xpath-server = "MCPfiles.xpath_server:mcp"
+
+[project.urls]
+Homepage = "https://github.com/TheWebScrapingClub/AI-Cursor-Scraping-Assistant"
+Repository = "https://github.com/TheWebScrapingClub/AI-Cursor-Scraping-Assistant"
+
+[tool.hatch.build.targets.wheel]
+packages = ["MCPfiles", "cursor-rules"]
